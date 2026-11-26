@@ -13,6 +13,12 @@
   ],
   "videos": [
     {
+      "id": "rfm7PptyziI",
+      "title": "The Cyberpunk TCG Has a Tier 0 Threat and You NEED To Know About It.",
+      "published": "2026-11-26T13:00:11+00:00",
+      "channelId": "UCU7W0L3dYD9jA1WabLBBzJA"
+    },
+    {
       "id": "lNRK4zhZnZw",
       "title": "Introduction to YYRs - CyberpunkTCG's Most EXPLOSIVE Deck!",
       "published": "2026-11-18T03:50:05+00:00",
@@ -67,12 +73,6 @@
       "channelId": "UCU7W0L3dYD9jA1WabLBBzJA"
     },
     {
-      "id": "9j2ondicjPU",
-      "title": "Cyberpunk TCG Blue Units Tier List for Set 1 \"Welcome to Night City\"",
-      "published": "2026-10-09T02:26:26+00:00",
-      "channelId": "UCU7W0L3dYD9jA1WabLBBzJA"
-    },
-    {
       "id": "3-8N-4ABAfU",
       "title": "CyberpunkTCG Masterclass #4 - Side Decking! (Learn to Side-Deck Like a Pro!)",
       "published": "2026-09-27T23:59:22+00:00",
@@ -116,10 +116,6 @@
     },
     {
       "id": "In1oTklGHNU",
-      "short": false
-    },
-    {
-      "id": "9j2ondicjPU",
       "short": false
     },
     {
@@ -173,7 +169,11 @@
     {
       "id": "lNRK4zhZnZw",
       "short": false
+    },
+    {
+      "id": "rfm7PptyziI",
+      "short": false
     }
   ],
-  "updatedAt": "2026-11-18T15:46:24.471Z"
+  "updatedAt": "2026-11-26T17:01:14.684Z"
 }
