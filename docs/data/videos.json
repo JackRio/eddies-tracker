@@ -13,6 +13,12 @@
   ],
   "videos": [
     {
+      "id": "5lDa07V8QSc",
+      "title": "Introduction to GGR - CyberpunkTCG's Most Interactive Midrange Deck!",
+      "published": "2026-11-26T17:44:34+00:00",
+      "channelId": "UCYEkVvvgmDsjNqdR6T7m_Hw"
+    },
+    {
       "id": "rfm7PptyziI",
       "title": "The Cyberpunk TCG Has a Tier 0 Threat and You NEED To Know About It.",
       "published": "2026-11-26T13:00:11+00:00",
@@ -101,12 +107,6 @@
       "title": "CyberpunkTCG Masterclass #3 - What you NEED to know to Elevate your Gameplay! (\"Get Good\" FAST!)",
       "published": "2026-08-29T07:54:42+00:00",
       "channelId": "UCYEkVvvgmDsjNqdR6T7m_Hw"
-    },
-    {
-      "id": "ESdyoHoKut8",
-      "title": "CyberpunkTCG Masterclass #2 - Archetypes, and Deckbuilding for your Playstyle!",
-      "published": "2026-08-27T05:58:48+00:00",
-      "channelId": "UCYEkVvvgmDsjNqdR6T7m_Hw"
     }
   ],
   "checked": [
@@ -128,10 +128,6 @@
     },
     {
       "id": "UOm4_KqiCdM",
-      "short": false
-    },
-    {
-      "id": "ESdyoHoKut8",
       "short": false
     },
     {
@@ -173,7 +169,11 @@
     {
       "id": "rfm7PptyziI",
       "short": false
+    },
+    {
+      "id": "5lDa07V8QSc",
+      "short": false
     }
   ],
-  "updatedAt": "2026-11-26T17:01:14.684Z"
+  "updatedAt": "2026-11-27T16:46:44.899Z"
 }
