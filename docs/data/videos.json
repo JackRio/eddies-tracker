@@ -13,10 +13,16 @@
   ],
   "videos": [
     {
-      "id": "5lDa07V8QSc",
-      "title": "Introduction to GGR - CyberpunkTCG's Most Interactive Midrange Deck!",
-      "published": "2026-11-26T17:44:34+00:00",
+      "id": "vmYNugucneE",
+      "title": "Introduction to GGR - CyberpunkTCG's Most INTERACTIVE Midrange Deck!",
+      "published": "2026-11-30T15:12:45+00:00",
       "channelId": "UCYEkVvvgmDsjNqdR6T7m_Hw"
+    },
+    {
+      "id": "jq4MJkCCOEs",
+      "title": "YYR Mirror Match Mayhem! - Night City Showdown Gameplay",
+      "published": "2026-11-29T16:45:32+00:00",
+      "channelId": "UCU7W0L3dYD9jA1WabLBBzJA"
     },
     {
       "id": "rfm7PptyziI",
@@ -73,12 +79,6 @@
       "channelId": "UCU7W0L3dYD9jA1WabLBBzJA"
     },
     {
-      "id": "WK5Tm7lOnNk",
-      "title": "YYR is the REAL best Cyberpunk TCG deck",
-      "published": "2026-10-17T02:26:49+00:00",
-      "channelId": "UCU7W0L3dYD9jA1WabLBBzJA"
-    },
-    {
       "id": "3-8N-4ABAfU",
       "title": "CyberpunkTCG Masterclass #4 - Side Decking! (Learn to Side-Deck Like a Pro!)",
       "published": "2026-09-27T23:59:22+00:00",
@@ -131,10 +131,6 @@
       "short": false
     },
     {
-      "id": "WK5Tm7lOnNk",
-      "short": false
-    },
-    {
       "id": "6hWbjUyecXw",
       "short": false
     },
@@ -171,9 +167,13 @@
       "short": false
     },
     {
-      "id": "5lDa07V8QSc",
+      "id": "vmYNugucneE",
+      "short": false
+    },
+    {
+      "id": "jq4MJkCCOEs",
       "short": false
     }
   ],
-  "updatedAt": "2026-11-27T16:46:44.899Z"
+  "updatedAt": "2026-11-30T19:25:56.502Z"
 }
