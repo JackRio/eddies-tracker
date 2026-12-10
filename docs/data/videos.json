@@ -13,6 +13,12 @@
   ],
   "videos": [
     {
+      "id": "38aKY2CCJaE",
+      "title": "Top 5 Cards That Could Be BANNED in the Cyberpunk Trading Card Game",
+      "published": "2026-12-09T22:00:26+00:00",
+      "channelId": "UCU7W0L3dYD9jA1WabLBBzJA"
+    },
+    {
       "id": "f9sbB2sf148",
       "title": "BBG is still the best deck, but does it matter? - Revisiting BBG, 3 months later!",
       "published": "2026-12-08T03:04:44+00:00",
@@ -79,12 +85,6 @@
       "channelId": "UCU7W0L3dYD9jA1WabLBBzJA"
     },
     {
-      "id": "Q_WJA6Fsd_Q",
-      "title": "The Ultimate Pre-Release Guide for the Cyberpunk Trading Card Game!",
-      "published": "2026-10-25T14:59:33+00:00",
-      "channelId": "UCU7W0L3dYD9jA1WabLBBzJA"
-    },
-    {
       "id": "3-8N-4ABAfU",
       "title": "CyberpunkTCG Masterclass #4 - Side Decking! (Learn to Side-Deck Like a Pro!)",
       "published": "2026-09-27T23:59:22+00:00",
@@ -124,10 +124,6 @@
     },
     {
       "id": "xPt9ndBaKtc",
-      "short": false
-    },
-    {
-      "id": "Q_WJA6Fsd_Q",
       "short": false
     },
     {
@@ -173,7 +169,11 @@
     {
       "id": "vx5z7Pd3fl4",
       "short": false
+    },
+    {
+      "id": "38aKY2CCJaE",
+      "short": false
     }
   ],
-  "updatedAt": "2026-12-08T18:41:12.224Z"
+  "updatedAt": "2026-12-10T22:59:05.834Z"
 }
