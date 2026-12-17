@@ -13,6 +13,12 @@
   ],
   "videos": [
     {
+      "id": "uNFj2Lz_OA0",
+      "title": "I TOPPED AT CHICAGO! EOR Chicago Recap and Review! (GGR Deck Profile!)",
+      "published": "2026-12-17T04:47:10+00:00",
+      "channelId": "UCYEkVvvgmDsjNqdR6T7m_Hw"
+    },
+    {
       "id": "RgJwG9Vv9FM",
       "title": "RareTotem is live!",
       "published": "2026-12-11T23:40:48+00:00",
@@ -101,12 +107,6 @@
       "title": "Introduction to RRx - CyberpunkTCG's Best Midrange Deck!",
       "published": "2026-09-19T05:53:42+00:00",
       "channelId": "UCYEkVvvgmDsjNqdR6T7m_Hw"
-    },
-    {
-      "id": "xPt9ndBaKtc",
-      "title": "Introduction to BBG - CyberpunkTCG's STRONGEST Day 1 Deck!",
-      "published": "2026-09-10T00:03:35+00:00",
-      "channelId": "UCYEkVvvgmDsjNqdR6T7m_Hw"
     }
   ],
   "checked": [
@@ -120,10 +120,6 @@
     },
     {
       "id": "wTbbphbbXb8",
-      "short": false
-    },
-    {
-      "id": "xPt9ndBaKtc",
       "short": false
     },
     {
@@ -173,7 +169,11 @@
     {
       "id": "pfuPeIXlDF0",
       "short": false
+    },
+    {
+      "id": "uNFj2Lz_OA0",
+      "short": false
     }
   ],
-  "updatedAt": "2026-12-11T23:40:57.831Z"
+  "updatedAt": "2026-12-17T13:21:15.759Z"
 }
