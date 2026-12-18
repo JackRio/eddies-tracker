@@ -13,6 +13,12 @@
   ],
   "videos": [
     {
+      "id": "Ub2z8C-q5Ng",
+      "title": "Let's Talk About Cyberpunk Trading Card Game's New Mechanics!",
+      "published": "2026-12-18T03:18:48+00:00",
+      "channelId": "UCU7W0L3dYD9jA1WabLBBzJA"
+    },
+    {
       "id": "uNFj2Lz_OA0",
       "title": "I TOPPED AT CHICAGO! EOR Chicago Recap and Review! (GGR Deck Profile!)",
       "published": "2026-12-17T04:47:10+00:00",
@@ -85,12 +91,6 @@
       "channelId": "UCU7W0L3dYD9jA1WabLBBzJA"
     },
     {
-      "id": "DastMCxSBbE",
-      "title": "Time to Throw Down At the CyberpunkTCG Night City Showdown!!",
-      "published": "2026-11-09T19:35:57+00:00",
-      "channelId": "UCU7W0L3dYD9jA1WabLBBzJA"
-    },
-    {
       "id": "3-8N-4ABAfU",
       "title": "CyberpunkTCG Masterclass #4 - Side Decking! (Learn to Side-Deck Like a Pro!)",
       "published": "2026-09-27T23:59:22+00:00",
@@ -120,10 +120,6 @@
     },
     {
       "id": "wTbbphbbXb8",
-      "short": false
-    },
-    {
-      "id": "DastMCxSBbE",
       "short": false
     },
     {
@@ -173,7 +169,11 @@
     {
       "id": "uNFj2Lz_OA0",
       "short": false
+    },
+    {
+      "id": "Ub2z8C-q5Ng",
+      "short": false
     }
   ],
-  "updatedAt": "2026-12-17T13:21:15.759Z"
+  "updatedAt": "2026-12-18T12:56:33.529Z"
 }
